@@ -1,0 +1,7 @@
+field_name,description,data_type,example
+sample_id,Synthetic unique identifier,Text,SAMPLE-0001
+timestamp,Date and time in ISO 8601 UTC format,DateTime,2026-01-01T08:00:00Z
+sensor,Sensor category,Text,voltage
+value,Measured sensor reading,Numeric,42
+threshold,Maximum allowed sensor reading,Numeric,60
+status,Original record status,Text,open

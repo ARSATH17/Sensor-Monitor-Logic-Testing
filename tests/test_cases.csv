@@ -1,0 +1,5 @@
+test_id,test_description,input_file,expected_result,observed_result,pass_fail,evidence
+TC-01,Original sensor records,data/practice-data.csv,CLASSIFIED,24 records processed,PASS,Pending
+TC-02,Missing sensor value,validation/missing-test.csv,MISSING,MISSING,PASS,Pending
+TC-03,Invalid sensor value,validation/invalid-test.csv,INVALID,INVALID,PASS,Pending
+TC-04,Out of range sensor value,validation/out-of-range-test.csv,OUT_OF_RANGE,OUT_OF_RANGE,PASS,Pending
